@@ -1,0 +1,39 @@
+{
+  "properties": [
+    {
+      "name": "langchain4j.open-ai.chat-model.api-key",
+      "type": "java.lang.String",
+      "description": "OpenAI API key used by the chat model."
+    },
+    {
+      "name": "langchain4j.open-ai.chat-model.model-name",
+      "type": "java.lang.String",
+      "description": "OpenAI model name used by the chat model."
+    },
+    {
+      "name": "langchain4j.open-ai.chat-model.base-url",
+      "type": "java.lang.String",
+      "description": "Base URL for the OpenAI chat model."
+    },
+    {
+      "name": "langchain4j.open-ai.chat-model.log-requests",
+      "type": "java.lang.Boolean",
+      "description": "Logs outgoing OpenAI requests."
+    },
+    {
+      "name": "langchain4j.open-ai.chat-model.log-responses",
+      "type": "java.lang.Boolean",
+      "description": "Logs incoming OpenAI responses."
+    },
+    {
+      "name": "langchain4j.open-ai.chat-model.timeout",
+      "type": "java.time.Duration",
+      "description": "Timeout for OpenAI chat model requests."
+    },
+    {
+      "name": "langchain4j.open-ai.chat-model.max-retries",
+      "type": "java.lang.Integer",
+      "description": "Maximum number of retries for OpenAI chat model requests."
+    }
+  ]
+}
